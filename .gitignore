@@ -1,0 +1,41 @@
+# ---- OrCAD Capture ----
+*.DBK
+*.dbk
+*.lck
+*.LCK
+*.log
+*.drc
+*.xrf
+*.tmp
+*-cache
+*.cache
+
+# ---- OrCAD PCB Editor (Allegro) ----
+*.jrl
+*.jrl,*
+*.brd,*
+*.dra,*
+*.log,*
+*.SAV
+*.sav
+signal/
+allegro/backup/
+
+# ---- PSpice ----
+# results (re-created by running the simulation)
+*.dat
+*.out
+*.msg
+*-PSpiceFiles/**/*.dat
+*-PSpiceFiles/**/*.out
+
+# ---- Office temporary files ----
+~$*
+*.~*
+
+# ---- System ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Check after the first week which other temporary files your OrCAD X version creates, and add them here.
