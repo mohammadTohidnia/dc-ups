@@ -1,0 +1,123 @@
+(ExpressProject "DC-UPS"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/07/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library")
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\dc-ups.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x"))
+  (Folder "Layout")
+  (Folder "Outputs")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "windows 11")
+  (PartMRUSelector
+    (C3216X7R2A105K160AA
+      (FullPartName "C3216X7R2A105K160AA.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796598362\C3216X7R2A105K160AA.OLB")
+      (DeviceIndex "0"))
+    (EEEFK1J470P
+      (FullPartName "EEEFK1J470P.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796598011\EEEFK1J470P.OLB")
+      (DeviceIndex "0"))
+    (LM5069MM-2NOPB
+      (FullPartName "LM5069MM-2NOPB.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796597829\LM5069MM-2NOPB.OLB")
+      (DeviceIndex "0"))
+    (PLT10HH9016R0PNL
+      (FullPartName "PLT10HH9016R0PNL.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796597187\PLT10HH9016R0PNL.OLB")
+      (DeviceIndex "0"))
+    (MMSZ5242BT1G
+      (FullPartName "MMSZ5242BT1G.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796597010\MMSZ5242BT1G.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0747KL
+      (FullPartName "RC0603FR-0747KL.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1796596887\ORCADCAPTUREXML\2266-RC0603FR-0747KLTR-ND.OLB")
+      (DeviceIndex "0"))
+    (SQD50P06-15L
+      (FullPartName "SQD50P06-15L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1796596457\ORCADCAPTUREXML\SQD50P06-15L_GE3TR-ND.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (SMBJ28CA
+      (FullPartName "SMBJ28CA.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796596097\SMBJ28CA.OLB")
+      (DeviceIndex "0"))
+    (0680L7000-05
+      (FullPartName "0680L7000-05.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796595767\0680L7000-05.OLB")
+      (DeviceIndex "0"))
+    (PJ-063BH
+      (FullPartName "PJ-063BH.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796595630\PJ-063BH.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+      (Path "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "TOP")
+      (Path "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "M1_INPUT")
+      (Select "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "M1_INPUT" "M1_INPUT_PROTECTION"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 531"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 549")
+        (Scroll "0 95")
+        (Zoom "264")
+        (Occurrence "/"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "TOP")
+      (Page "SYSTEM_BLOCKS"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1290 24 549")
+        (Scroll "65 252")
+        (Zoom "166")
+        (Occurrence "/M1"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M1_INPUT")
+      (Page "M1_INPUT_PROTECTION"))))
