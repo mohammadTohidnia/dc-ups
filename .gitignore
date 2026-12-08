@@ -39,3 +39,13 @@ desktop.ini
 .DS_Store
 
 # Check after the first week which other temporary files your OrCAD X version creates, and add them here.
+
+# ---- added 2026-12-08 ----
+# Capture design lock file (exists while the design is open)
+*.DSNlck
+*.dsnlck
+# numbered temp files and Allegro backups
+*.tmp,*
+*.orig
+# Allegro signal-integrity run folder
+signoise.run/
