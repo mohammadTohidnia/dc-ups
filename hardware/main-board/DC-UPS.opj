@@ -1,9 +1,14 @@
 (ExpressProject "DC-UPS"
   (ProjectVersion "19981106")
-  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/07/26]")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/08/26]")
   (ProjectType "Analog or A/D Mixed Mode")
   (Folder "Design Resources"
-    (Folder "Library")
+    (Folder "Library"
+      (File
+         "E:\PoliTo\Semester3\ESE\OrcadX_WorkingDirectory\cdssetup\workspace\projects\fulladder\DC_UPS_LIB.OLB"
+        (Type "Schematic Library"))
+      (File "..\libraries\symbols\dc_ups_library.olb"
+        (Type "Schematic Library")))
     ("Allegro Netlist Directory" "allegro")
     (DOCKED "TRUE")
     (DOCKING_POSITION "59420")
@@ -83,26 +88,22 @@
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "TOP")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
          "M1_INPUT")
-      (Select "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M1_INPUT" "M1_INPUT_PROTECTION"))
+      (Path "Design Resources" "Library")
+      (Select "Design Resources" "Library"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 531"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 308 0 531"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 549")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1182 24 549")
         (Scroll "0 95")
         (Zoom "264")
         (Occurrence "/"))
@@ -113,8 +114,8 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1290 24 549")
-        (Scroll "65 252")
+        (Placement "44 0 1 -1 -1 5 24 5 1182 24 549")
+        (Scroll "65 65")
         (Zoom "166")
         (Occurrence "/M1"))
       (Path

@@ -49,3 +49,6 @@ desktop.ini
 *.orig
 # Allegro signal-integrity run folder
 signoise.run/
+# Capture library lock file (exists while the library is open)
+*.OLBlck
+*.olblck

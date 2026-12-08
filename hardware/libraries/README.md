@@ -1,6 +1,6 @@
 # Shared libraries
 
-- `symbols/`  – Capture symbols (`.olb`): downloaded parts + our own `DC_UPS_LIB.olb`
+- `symbols/`  – Capture symbols (`.olb`) of downloaded parts (one `.olb` per part)
 - `footprints/` – footprints (`.dra`, `.psm`), padstacks (`.pad`) and shapes (`.ssm`, `.fsm`)
 - `step/` – 3D models (`.step`, `.stp`)
 
@@ -25,7 +25,12 @@ Setup → User Preferences → Paths → Library: add the repo folders to
 
 (relative to `hardware\main-board`, where the `.brd` is opened). Without this, PCB Editor cannot find footprints downloaded by another team member.
 
+## Placing a part someone else already downloaded
+No need to download it again: Place → Part → Add Library → pick its `.olb` in `hardware/libraries/symbols`.
+
 ## Rules
+- Set **Manufacturer** and **Manufacturer Part Number** (BOM values) on the placed part in the schematic (Property Editor). The BOM reads these.
+- Do not run "Update Cache" on downloaded parts – it can replace a symbol whose properties were edited.
 - Fix a wrong footprint **here** (in the repo copy), commit it, and tell the team; never only in your local `downloaded_parts`.
-- Use the MPN from the BOM in the part properties (Manufacturer, Manufacturer Part Number), even if the symbol came from an equivalent part.
+- Use the BOM MPN even if the symbol came from an equivalent part (e.g. TVS: symbol SMBJ28CA, MPN Würth 824521281).
 - No spaces in file names (OrCAD netlister). `step/SMBJ 28CA.step` came with a space from SnapMagic – keep the name as long as the footprint refers to it.
