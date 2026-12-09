@@ -1,6 +1,6 @@
 (ExpressProject "DC-UPS"
   (ProjectVersion "19981106")
-  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/08/26]")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/09/26]")
   (ProjectType "Analog or A/D Mixed Mode")
   (Folder "Design Resources"
     (Folder "Library"
@@ -16,9 +16,68 @@
     (File ".\dc-ups.dsn"
       (Type "Schematic Design"))
     (BuildFileAddedOrDeleted "x")
-    (CompileFileAddedOrDeleted "x"))
+    (CompileFileAddedOrDeleted "x")
+    (Board_sim_option "VHDL_flow")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "TRUE")
+    (DRC_View_Output "TRUE")
+    (DRC_View_Output_Type "2")
+    (DRC_Preserved_Waived "FALSE")
+    (RUN_Online_Rules "TRUE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Check_Ports "TRUE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Check_Single_Node_Nets_Online "FALSE")
+    (DRC_Check_No_Driving_Source_Online "FALSE")
+    (DRC_Check_Duplicate_NetNames_Online "FALSE")
+    (DRC_Check_Off-Page_Connectors_Online "FALSE")
+    (DRC_Check_Ports_Online "FALSE")
+    (DRC_Check_Unconnected_Nets_Online "FALSE")
+    (DRC_Check_Floating_Pins_Online "FALSE")
+    (DRC_Run_Electrical_Reports "TRUE")
+    (DRC_Report_Netnames "TRUE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Report_Ports_and_Off-page_Connectors "TRUE")
+    (DRC_Check_for_Misleading_TAP "FALSE")
+    (DRC_Run_Physical_Rules "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync "TRUE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
+    (DRC_Check_High_Speed_Props_Syntax "TRUE")
+    (DRC_Check_Missing_Pin_Numbers "TRUE")
+    (DRC_Check_Device_With_No_Pins "TRUE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility_Online "FALSE")
+    (DRC_Check_PCB_Footprint_Property_Online "FALSE")
+    (DRC_Check_Normal_Convert_View_Sync_Online "FALSE")
+    (DRC_Check_Incorrect_PinGroup_Assignment_Online "FALSE")
+    (DRC_Check_Missing_Pin_Numbers_Online "FALSE")
+    (DRC_Check_Device_With_No_Pins_Online "FALSE")
+    (DRC_Check_Power_Ground_Short_Online "FALSE")
+    (DRC_Check_Name_Prop_For_HierBlocks_Online "FALSE")
+    (DRC_Run_Physical_Reports "TRUE")
+    (DRC_Visible_Power_pins "FALSE")
+    (DRC_Report_Unused_Part_Packages "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Run_Simulation_Rules "TRUE")
+    (DRC_Check_Pspice_Model_Lib_Path_Online "TRUE")
+    (DRC_Run_Custom_Rules "FALSE")
+    (DRC_Report_File
+       "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DRC"))
   (Folder "Layout")
-  (Folder "Outputs")
+  (Folder "Outputs"
+    (File ".\dc-ups.drc"
+      (Type "Report")))
   (Folder "PSpice Resources"
     (Folder "Simulation Profiles")
     (Folder "Model Libraries"
@@ -31,10 +90,82 @@
   (Folder "Logs")
   (MPSSessionName "windows 11")
   (PartMRUSelector
+    (PORTLEFT-L
+      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (GND_POWER
+      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (0
+      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (GRM188R72A104KA35D
+      (FullPartName "GRM188R72A104KA35D.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796817797\GRM188R72A104KA35D.OLB")
+      (DeviceIndex "0"))
+    (CRA2512-FZ-R010ELF
+      (FullPartName "CRA2512-FZ-R010ELF.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796816394\CRA2512-FZ-R010ELF.OLB")
+      (DeviceIndex "0"))
     (C3216X7R2A105K160AA
       (FullPartName "C3216X7R2A105K160AA.Normal")
       (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796598362\C3216X7R2A105K160AA.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796815616\C3216X7R2A105K160AA.OLB")
+      (DeviceIndex "0"))
+    (B360A-13-F
+      (FullPartName "B360A-13-F.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796815587\B360A-13-F.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0710KL
+      (FullPartName "RC0603FR-0710KL.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796815475\RC0603FR-0710KL.OLB")
+      (DeviceIndex "0"))
+    (IRF1018ESTRLPBF
+      (FullPartName "IRF1018ESTRLPBF.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796814828\IRF1018ESTRLPBF.OLB")
+      (DeviceIndex "0"))
+    (GRM188R71E474KA12D
+      (FullPartName "GRM188R71E474KA12D.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796814268\GRM188R71E474KA12D.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0720KL
+      (FullPartName "RC0603FR-0720KL.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1796814001\ORCADCAPTUREXML\311-20.0KHRTR-ND.OLB")
+      (DeviceIndex "0"))
+    (WSL25128L000FEA18
+      (FullPartName "WSL25128L000FEA18.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796813665\WSL25128L000FEA18.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-074K64L
+      (FullPartName "RC0603FR-074K64L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796813124\RC0603FR-074K64L.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0747K5L
+      (FullPartName "RC0603FR-0747K5L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796813087\RC0603FR-0747K5L.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0715K4L
+      (FullPartName "RC0603FR-0715K4L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796813017\RC0603FR-0715K4L.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0795K3L
+      (FullPartName "RC0603FR-0795K3L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796812991\RC0603FR-0795K3L.OLB")
       (DeviceIndex "0"))
     (EEEFK1J470P
       (FullPartName "EEEFK1J470P.Normal")
@@ -66,9 +197,6 @@
       (LibraryName
          "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1796596457\ORCADCAPTUREXML\SQD50P06-15L_GE3TR-ND.OLB")
       (DeviceIndex "0"))
-    (GND
-      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
     (SMBJ28CA
       (FullPartName "SMBJ28CA.Normal")
       (LibraryName
@@ -78,34 +206,34 @@
       (FullPartName "0680L7000-05.Normal")
       (LibraryName
          "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796595767\0680L7000-05.OLB")
-      (DeviceIndex "0"))
-    (PJ-063BH
-      (FullPartName "PJ-063BH.Normal")
-      (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796595630\PJ-063BH.OLB")
       (DeviceIndex "0")))
   (GlobalState
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "TOP")
+      (Path "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
          "M1_INPUT")
-      (Path "Design Resources" "Library")
-      (Select "Design Resources" "Library"))
+      (Path "Outputs")
+      (Select "Design Resources"
+         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "M1_INPUT" "M1_INPUT_PROTECTION"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 308 0 531"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 351 0 528"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1182 24 549")
-        (Scroll "0 95")
-        (Zoom "264")
+        (Placement "44 0 1 -1 -1 5 24 5 1139 24 546")
+        (Scroll "0 27")
+        (Zoom "132")
         (Occurrence "/"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
@@ -114,9 +242,9 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1182 24 549")
-        (Scroll "65 65")
-        (Zoom "166")
+        (Placement "44 0 1 -1 -1 5 24 5 1139 24 546")
+        (Scroll "208 198")
+        (Zoom "136")
         (Occurrence "/M1"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
