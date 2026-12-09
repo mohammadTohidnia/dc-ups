@@ -214,24 +214,21 @@
          "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
          "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "TOP")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M1_INPUT")
+         "M8_SENSORS")
       (Path "Outputs")
       (Select "Design Resources"
          "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M1_INPUT" "M1_INPUT_PROTECTION"))
+         "TOP"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 351 0 528"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 274 0 528"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1139 24 546")
+        (Placement "44 0 1 -1 -1 5 24 5 1216 24 546")
         (Scroll "0 27")
         (Zoom "132")
         (Occurrence "/"))
@@ -242,11 +239,21 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1139 24 546")
-        (Scroll "208 198")
+        (Placement "44 0 1 -1 -1 5 24 5 1216 24 546")
+        (Scroll "0 198")
         (Zoom "136")
         (Occurrence "/M1"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
       (Schematic "M1_INPUT")
-      (Page "M1_INPUT_PROTECTION"))))
+      (Page "M1_INPUT_PROTECTION"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1216 24 546")
+        (Scroll "-104 30")
+        (Zoom "100"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M8_SENSORS")
+      (Page "M8_SENSORS"))))
