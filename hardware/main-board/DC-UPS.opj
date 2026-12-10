@@ -211,24 +211,27 @@
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M8_SENSORS")
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "TOP")
+      (Path "Design Resources"
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "M1_INPUT")
       (Path "Outputs")
       (Select "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "TOP"))
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "M1_INPUT" "M1_INPUT_PROTECTION"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 274 0 528"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 528"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1216 24 546")
+        (Placement "44 0 1 -1 -1 5 24 5 1290 24 546")
         (Scroll "0 27")
         (Zoom "132")
         (Occurrence "/"))
@@ -239,8 +242,8 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1216 24 546")
-        (Scroll "0 198")
+        (Placement "44 0 1 -1 -1 5 24 5 1290 24 546")
+        (Scroll "0 0")
         (Zoom "136")
         (Occurrence "/M1"))
       (Path
@@ -250,8 +253,8 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1216 24 546")
-        (Scroll "-104 30")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 546")
+        (Scroll "-141 0")
         (Zoom "100"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
