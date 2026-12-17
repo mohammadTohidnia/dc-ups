@@ -93,157 +93,142 @@
   (Folder "Logs")
   (MPSSessionName "windows 11")
   (PartMRUSelector
-    (UPW1J221MPD
-      (FullPartName "UPW1J221MPD.Normal")
+    (SMAJ13A
+      (FullPartName "SMAJ13A.Normal")
       (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797504233\ORCADCAPTUREXML\493-1942-ND.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797524846\ORCADCAPTUREXML\SMAJ13ALFTR-ND.OLB")
+      (DeviceIndex "0"))
+    (SMAJ6P0A
+      (FullPartName "SMAJ6P0A.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797524587\ORCADCAPTUREXML\SMAJ6.0ALFTR-ND.OLB")
+      (DeviceIndex "0"))
+    (IHLP4040DZER6R8M01
+      (FullPartName "IHLP4040DZER6R8M01.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797523706\ORCADCAPTUREXML\541-1303-2-ND.OLB")
+      (DeviceIndex "0"))
+    (SMAJ10A
+      (FullPartName "SMAJ10A.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797523355\ORCADCAPTUREXML\SMAJ10ALFTR-ND.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-0712K7L
+      (FullPartName "RC0603FR-0712K7L.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797523096\ORCADCAPTUREXML\311-12.7KHRTR-ND.OLB")
       (DeviceIndex "0"))
     (PORTLEFT-L
       (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
-    (GND
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
-    (0
-      (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+    (WSL2512R0200FEA18
+      (FullPartName "WSL2512R0200FEA18.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797521390\WSL2512R0200FEA18.OLB")
       (DeviceIndex "0"))
     (PORTRIGHT-R
       (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
-    (GRM188R71E474KA12D
-      (FullPartName "GRM188R71E474KA12D.Normal")
+    (RC0603FR-079K09L
+      (FullPartName "RC0603FR-079K09L.Normal")
       (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796814268\GRM188R71E474KA12D.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797519844\RC0603FR-079K09L.OLB")
       (DeviceIndex "0"))
-    (TK40S06N1L,LQ
-      (FullPartName "TK40S06N1L,LQ.Normal")
+    (VCC_ARROW
+      (LibraryName "E:\ORCAD\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (RC0603FR-07100KL
+      (FullPartName "RC0603FR-07100KL.Normal")
       (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797502619\ORCADCAPTUREXML\264-TK40S06N1LLQTR-ND.OLB")
-      (DeviceIndex "0"))
-    (LM74700QDBVRQ1
-      (FullPartName "LM74700QDBVRQ1.Normal")
-      (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797502496\LM74700QDBVRQ1.OLB")
-      (DeviceIndex "0"))
-    (PORTLEFT-R
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
-    (RC0603FR-0747KL
-      (FullPartName "RC0603FR-0747KL.Normal")
-      (LibraryName
-         "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\2266-RC0603FR-0747KLTR-ND.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797519566\RC0603FR-07100KL.OLB")
       (DeviceIndex "0"))
     (C3216X7R2A105K160AA
       (FullPartName "C3216X7R2A105K160AA.Normal")
       (LibraryName
          "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\C3216X7R2A105K160AA.OLB")
       (DeviceIndex "0"))
+    (GRM188R71A225KE15D
+      (FullPartName "GRM188R71A225KE15D.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797519236\GRM188R71A225KE15D.OLB")
+      (DeviceIndex "0"))
+    (GRM188R71E474KA12D
+      (FullPartName "GRM188R71E474KA12D.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797519112\GRM188R71E474KA12D.OLB")
+      (DeviceIndex "0"))
+    (GRM1885C1H470JA01D
+      (FullPartName "GRM1885C1H470JA01D.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797519054\GRM1885C1H470JA01D.OLB")
+      (DeviceIndex "0"))
+    (IHLP4040DZER150M5A
+      (FullPartName "IHLP4040DZER150M5A.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797518437\ORCADCAPTUREXML\541-IHLP4040DZER150M5ATR-ND.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (06035A160JAT2A
+      (FullPartName "06035A160JAT2A.Normal")
+      (LibraryName
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797517933\06035A160JAT2A.OLB")
+      (DeviceIndex "0"))
     (GRM188R72A104KA35D
       (FullPartName "GRM188R72A104KA35D.Normal")
       (LibraryName
          "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\GRM188R72A104KA35D.OLB")
       (DeviceIndex "0"))
-    (BQ24610RGER
-      (FullPartName "BQ24610RGER.Normal")
-      (LibraryName
-         "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\296-29437-2-ND.OLB")
-      (DeviceIndex "0"))
-    (PORTBOTH-L
-      (LibraryName "E:\ORCAD\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
     (PORTRIGHT-L
       (LibraryName "E:\ORCAD\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
-    (CSD18534Q5A
-      (FullPartName "CSD18534Q5A.Normal")
+    (12101C475K4T2A
+      (FullPartName "12101C475K4T2A.Normal")
       (LibraryName
-         "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\296-35583-2-ND.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1797517266\12101C475K4T2A.OLB")
       (DeviceIndex "0"))
-    (RESISTOR
-      (FullPartName "RESISTOR.Normal")
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
-      (DeviceIndex "0"))
-    (CRA2512-FZ-R010ELF
-      (FullPartName "CRA2512-FZ-R010ELF.Normal")
+    (LM76003RNPR
+      (FullPartName "LM76003RNPR.Normal")
       (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796816394\CRA2512-FZ-R010ELF.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797516647\ORCADCAPTUREXML\296-49740-2-ND.OLB")
       (DeviceIndex "0"))
-    (XT30PW-M
-      (FullPartName "XT30PW-M.Normal")
+    (LM76002RNPR
+      (FullPartName "LM76002RNPR.Normal")
       (LibraryName
-         "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\XT30PW-M.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797516577\ORCADCAPTUREXML\296-LM76002RNPRTR-ND.OLB")
       (DeviceIndex "0"))
-    (GND_SIGNAL
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
-    (BQ7791500PWR
-      (FullPartName "BQ7791500PWR.Normal")
+    (UPW1J221MPD
+      (FullPartName "UPW1J221MPD.Normal")
       (LibraryName
-         "G:\POLITO\_ESE_PROJECT\DC-UPS\HARDWARE\LIBRARIES\SYMBOLS\296-50995-2-ND.OLB")
+         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\UL_PART_1797504233\ORCADCAPTUREXML\493-1942-ND.OLB")
       (DeviceIndex "0"))
-    (CON4
-      (FullPartName "CON4.Normal")
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
-      (DeviceIndex "0"))
-    (CON6
-      (FullPartName "CON6.Normal")
-      (LibraryName "G:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
-      (DeviceIndex "0"))
-    (GND_POWER
+    (0
       (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
-    (B360A-13-F
-      (FullPartName "B360A-13-F.Normal")
-      (LibraryName
-         "E:\POLITO\SEMESTER3\ESE\ORCADX_WORKINGDIRECTORY\CDSSETUP\ORCAD_CAPTURE\26.1.0\TEMP\DOWNLOADED_PARTS\SNAPEDA_PART_1796815587\B360A-13-F.OLB")
       (DeviceIndex "0")))
   (GlobalState
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
          "TOP")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M1_INPUT")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M2_ORING")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M3_CHARGER")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M4_PROTECTION")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M5_ORING")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M8_SENSORS")
-      (Path "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "Design Cache")
       (Path "Design Resources" "Library")
       (Path "Design Resources" "Library"
          "E:\PoliTo\Semester3\ESE\OrcadX_WorkingDirectory\cdssetup\workspace\projects\fulladder\DC_UPS_LIB.OLB")
-      (Path "Outputs")
-      (Select "Design Resources"
-         "E:\PoliTo\Semester3\ESE\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "TOP" "SYSTEM_BLOCKS"))
+      (Path "Outputs"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 303 0 528"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 248 0 528"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 906 24 546")
-        (Scroll "0 42")
+        (Placement "44 0 1 -1 -1 -1 -1 5 961 24 546")
+        (Scroll "7 21")
         (Zoom "97")
         (Occurrence "/"))
       (Path
@@ -253,9 +238,9 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 906 24 546")
-        (Scroll "0 0")
-        (Zoom "100")
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
+        (Scroll "678 414")
+        (Zoom "200")
         (Occurrence "/M1"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
@@ -264,7 +249,7 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 906 24 546")
+        (Placement "44 0 1 -1 -1 -1 -1 5 961 24 546")
         (Scroll "209 257")
         (Zoom "100")
         (Occurrence "/M3"))
@@ -275,8 +260,8 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 906 24 546")
-        (Scroll "80 0")
+        (Placement "44 0 1 -1 -1 -1 -1 5 961 24 546")
+        (Scroll "576 0")
         (Zoom "100")
         (Occurrence "/M4"))
       (Path
@@ -286,8 +271,8 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 906 24 546")
-        (Scroll "199 422")
+        (Placement "44 0 1 -1 -1 -1 -1 5 961 24 546")
+        (Scroll "323 0")
         (Zoom "132")
         (Occurrence "/M8"))
       (Path
@@ -297,7 +282,7 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 906 24 546")
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
         (Scroll "0 2")
         (Zoom "132")
         (Occurrence "/M2"))
@@ -308,13 +293,46 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 906 24 546")
-        (Scroll "46 0")
-        (Zoom "100")
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
+        (Scroll "-137 -4")
+        (Zoom "67")
         (Occurrence "/M5"))
       (Path
          "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
       (Schematic "M5_ORING")
-      (Page "M5_ORING")))
+      (Page "M5_ORING"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
+        (Scroll "2036 90")
+        (Zoom "196")
+        (Occurrence "/M6a"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M6a_BUCK_12V")
+      (Page "M6a_BUCK_12V"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
+        (Scroll "239 0")
+        (Zoom "98")
+        (Occurrence "/M6b"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M6b_BUCK_9V")
+      (Page "M6b_BUCK_9V"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 961 24 546")
+        (Scroll "0 123")
+        (Zoom "100")
+        (Occurrence "/M6c"))
+      (Path
+         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M6c_BUCK_5V")
+      (Page "M6c_BUCK_5V")))
   (LastUsedLibraryBrowseDirectory
      "G:\polito\_ese_project\dc-ups\hardware\libraries\symbols"))
