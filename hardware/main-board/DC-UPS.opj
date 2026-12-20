@@ -1,6 +1,6 @@
 (ExpressProject "DC-UPS"
   (ProjectVersion "19981106")
-  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/18/26]")
+  (SoftwareVersion "25.1 S050 (4459063)  [7/18/2026]-[12/20/26]")
   (ProjectType "Analog or A/D Mixed Mode")
   (Folder "Design Resources"
     (Folder "Library"
@@ -113,7 +113,7 @@
       (Sort User)))
   (DefaultLibraryBrowseDirectory "library\PSpice")
   (Folder "Logs")
-  (MPSSessionName "windows 11")
+  (MPSSessionName "jyoti")
   (PartMRUSelector
     (PORTRIGHT-R
       (LibraryName "E:\PROGRAM_FILES\ORCADX\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
@@ -234,169 +234,33 @@
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn")
+         "c:\polito\stuff\electronic systems engineering\project\dc-ups\hardware\main-board\dc-ups.dsn")
       (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
+         "c:\polito\stuff\electronic systems engineering\project\dc-ups\hardware\main-board\dc-ups.dsn"
          "TOP")
       (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M1_INPUT")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M2_ORING")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M3_CHARGER")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M5_ORING")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M6a_BUCK_12V")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M6b_BUCK_9V")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M6c_BUCK_5V")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M7_BUCK_3V3")
-      (Path "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"
-         "M8_SENSORS")
+         "c:\polito\stuff\electronic systems engineering\project\dc-ups\hardware\main-board\dc-ups.dsn"
+         "M10_UI")
       (Path "Design Resources" "Library")
-      (Path "Design Resources" "Library"
-         "E:\PoliTo\Semester3\ESE\OrcadX_WorkingDirectory\cdssetup\workspace\projects\fulladder\DC_UPS_LIB.OLB")
       (Path "Outputs")
       (Select "Design Resources"
-         "e:\polito\semester3\ese\project\dc-ups-prj\hardware\main-board\dc-ups.dsn"))
+         "c:\polito\stuff\electronic systems engineering\project\dc-ups\hardware\main-board\dc-ups.dsn"
+         "M10_UI" "M10_UI"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 260 0 503"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 341"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "262 108")
-        (Zoom "122")
-        (Occurrence "/"))
+        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 359")
+        (Scroll "-141 0")
+        (Zoom "100"))
       (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "TOP")
-      (Page "SYSTEM_BLOCKS"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "1126 279")
-        (Zoom "212")
-        (Occurrence "/M1"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M1_INPUT")
-      (Page "M1_INPUT_PROTECTION"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "-76 0")
-        (Zoom "50")
-        (Occurrence "/M3"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M3_CHARGER")
-      (Page "M3_CHARGER"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 949 24 521")
-        (Scroll "330 538")
-        (Zoom "114")
-        (Occurrence "/M4"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M4_PROTECTION")
-      (Page "M4_PROTECTION"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "0 253")
-        (Zoom "106")
-        (Occurrence "/M8"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M8_SENSORS")
-      (Page "M8_SENSORS"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "1071 102")
-        (Zoom "212")
-        (Occurrence "/M2"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M2_ORING")
-      (Page "M2_ORING"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "1136 106")
-        (Zoom "212")
-        (Occurrence "/M5"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M5_ORING")
-      (Page "M5_ORING"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "0 16")
-        (Zoom "114")
-        (Occurrence "/M6a"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M6a_BUCK_12V")
-      (Page "M6a_BUCK_12V"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "0 183")
-        (Zoom "196")
-        (Occurrence "/M6b"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M6b_BUCK_9V")
-      (Page "M6b_BUCK_9V"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "0 130")
-        (Zoom "100")
-        (Occurrence "/M6c"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M6c_BUCK_5V")
-      (Page "M6c_BUCK_5V"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 949 24 521")
-        (Scroll "-146 -2")
-        (Zoom "64")
-        (Occurrence "/M7"))
-      (Path
-         "E:\POLITO\SEMESTER3\ESE\PROJECT\DC-UPS-PRJ\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
-      (Schematic "M7_BUCK_3V3")
-      (Page "M7_BUCK_3V3")))
+         "C:\POLITO\STUFF\ELECTRONIC SYSTEMS ENGINEERING\PROJECT\DC-UPS\HARDWARE\MAIN-BOARD\DC-UPS.DSN")
+      (Schematic "M10_UI")
+      (Page "M10_UI")))
   (LastUsedLibraryBrowseDirectory
      "G:\polito\_ese_project\dc-ups\hardware\libraries\symbols"))
