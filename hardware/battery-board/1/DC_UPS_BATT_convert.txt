@@ -1,0 +1,9 @@
+The conversion of the project was successful.
+
+The new directory structure is as follows:
+
+E:/PoliTo/Semester3/ESE/project/dc-ups-prj/hardware/battery-board/1
+    DC_UPS_BATT.opj
+    dc_ups_batt.dsn
+E:/PoliTo/Semester3/ESE/project/dc-ups-prj/hardware/battery-board/1/DC_UPS_BATT-PSpiceFiles
+E:/PoliTo/Semester3/ESE/project/dc-ups-prj/hardware/battery-board/1/DC_UPS_BATT-PSpiceFiles/BATTERY
